@@ -1,0 +1,6 @@
+.venv/
+frames/
+__pycache__/
+*.mp4
+timestamps.txt
+merged_scenes.txt
